@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Memoria — Memory Card Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <span class="logo">Memoria</span>
+        <small class="tag">Flip. Match. Master.</small>
+      </div>
+      <div class="controls">
+        <label>Difficulty
+          <select id="difficulty">
+            <option value="easy">Easy — 4×4</option>
+            <option value="medium">Medium — 6×6</option>
+            <option value="hard">Hard — 8×8</option>
+          </select>
+        </label>
+        <button id="new-game" class="btn primary">New Game</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats">
+      <div class="stat"><div class="label">Time</div><div id="timer">00:00</div></div>
+      <div class="stat"><div class="label">Moves</div><div id="moves">0</div></div>
+      <div class="stat"><div class="label">Matches</div><div id="matches">0</div></div>
+      <div class="stat"><div class="label">Best</div><div id="best">—</div></div>
+    </section>
+
+    <section id="board" class="board">
+      <!-- Cards injected by JS -->
+    </section>
+
+    <section id="message" class="message" hidden>
+      <div class="message-panel">
+        <h2>🎉 Congratulations!</h2>
+        <p id="message-text"></p>
+        <div class="actions">
+          <button id="again" class="btn primary">Play Again</button>
+          <button id="share" class="btn ghost">Share Score</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <h4>Tips</h4>
+      <ul>
+        <li>Start with the easy level to build memory.</li>
+        <li>Use rhythm — flip pairs in groups.</li>
+        <li>Track best time & moves to beat yourself.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with ♥ — Responsive, accessible, and lightweight (HTML/CSS/JS)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
